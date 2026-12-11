@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "name": "sales-unit-cost-by-year-and-category",
+      "measure": "Medidas[sum_medida_unit_cost]",
+      "dimensions": [
+        "'Calendar'[Year]",
+        "'ProductCategory'[ProductCategory]"
+      ],
+      "filters": [
+        "TREATAS({2009}, 'Calendar'[Year])"
+      ],
+      "baselineExpression": "SUM(Sales[UnitCost])",
+      "optimizedExpression": "SUMX(Sales, Sales[UnitCost])",
+      "absoluteTolerance": 0.0,
+      "relativeTolerance": 0.0
+    }
+  ]
+}

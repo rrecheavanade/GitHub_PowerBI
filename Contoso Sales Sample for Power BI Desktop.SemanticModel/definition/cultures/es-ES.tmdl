@@ -1,0 +1,150 @@
+cultureInfo es-ES
+	translations
+		model Model
+			table Channel
+				caption: Canal
+				description: Canal de venta asociado a cada operación.
+				column Channel
+					caption: Clave de canal
+				column ChannelName
+					caption: Nombre del canal
+					description: Nombre descriptivo del canal de venta.
+			table Sales
+				caption: Ventas
+				description: Operaciones de venta y sus importes, cantidades y costes.
+				column UnitCost
+					caption: Coste unitario
+					description: Coste unitario asociado a la línea de venta.
+				column UnitPrice
+					caption: Precio unitario
+					description: Precio unitario asociado a la línea de venta.
+				column SalesQuantity
+					caption: Cantidad vendida
+					description: Cantidad de unidades vendidas.
+				column ReturnQuantity
+					caption: Cantidad devuelta
+					description: Cantidad de unidades devueltas.
+				column ReturnAmount
+					caption: Importe devuelto
+					description: Importe asociado a las unidades devueltas.
+				column DiscountQuantity
+					caption: Cantidad con descuento
+					description: Cantidad de unidades afectadas por el descuento.
+				column DiscountAmount
+					caption: Importe del descuento
+					description: Importe total del descuento aplicado.
+				column TotalCost
+					caption: Coste total
+					description: Coste total asociado a las líneas de venta.
+				column SalesAmount
+					caption: Importe de ventas
+					description: Importe bruto de las ventas en el contexto aplicado.
+			table Stores
+				caption: Tiendas
+				description: Tiendas, ubicación, tipo y superficie comercial.
+				column StoreType
+					caption: Tipo de tienda
+					description: Clasificación del tipo de tienda.
+				column StoreName
+					caption: Nombre de tienda
+					description: Nombre comercial de la tienda.
+				column Status
+					caption: Estado
+					description: Estado operativo actual de la tienda.
+				column CloseReason
+					caption: Motivo de cierre
+					description: Motivo por el que una tienda fue cerrada.
+				column EmployeeCount
+					caption: Número de empleados
+					description: Número de empleados asociados a la tienda.
+				column SellingAreaSize
+					caption: Superficie de venta
+					description: Superficie comercial disponible en la tienda.
+			table Promotion
+				caption: Promociones
+				description: Promociones, descuentos y periodos de vigencia.
+				column PromotionLabel
+					caption: Etiqueta de promoción
+					description: Etiqueta breve de la promoción.
+				column PromotionName
+					caption: Nombre de promoción
+					description: Nombre completo de la promoción.
+				column DiscountPercent
+					caption: Porcentaje de descuento
+					description: Porcentaje de descuento aplicado por la promoción.
+				column StartDate
+					caption: Fecha de inicio
+					description: Fecha en que comienza la promoción.
+				column EndDate
+					caption: Fecha de fin
+					description: Fecha en que finaliza la promoción.
+			table ProductSubcategory
+				caption: Subcategorías de producto
+				description: Subcategorías que clasifica cada producto.
+				column ProductSubcategory
+					caption: Subcategoría de producto
+					description: Subcategoría a la que pertenece el producto.
+			table ProductCategory
+				caption: Categorías de producto
+				description: Categorías principales de los productos.
+				column ProductCategory
+					caption: Categoría de producto
+					description: Categoría principal del producto.
+			table Product
+				caption: Productos
+				description: Productos, fabricante, marca y costes unitarios.
+				column ProductName
+					caption: Nombre de producto
+					description: Nombre comercial del producto.
+				column ProductDescription
+					caption: Descripción del producto
+					description: Descripción detallada del producto.
+				column Manufacturer
+					caption: Fabricante
+					description: Fabricante responsable del producto.
+				column BrandName
+					caption: Marca
+					description: Marca comercial del producto.
+				column ClassName
+					caption: Clase
+					description: Clase o nivel comercial del producto.
+				column UnitCost
+					caption: Coste unitario
+					description: Coste unitario del producto.
+				column UnitPrice
+					caption: Precio unitario
+					description: Precio unitario del producto.
+			table Geography
+				caption: Geografía
+				description: Divisiones geográficas de las tiendas.
+				column GeographyType
+					caption: Tipo geográfico
+					description: Tipo de división geográfica.
+				column ContinentName
+					caption: Nombre del continente
+					description: Nombre del continente.
+				column RegionCountryName
+					caption: Región o país
+					description: Región o país asociado a la tienda.
+			table Calendar
+				caption: Calendario
+				description: Dimensión de fechas con año, trimestre, mes y día.
+				column MonthName
+					caption: Nombre del mes
+					description: Nombre del mes de la fecha.
+				column DayOfWeekName
+					caption: Nombre del día de la semana
+					description: Nombre del día de la semana.
+				column Year
+					caption: Año
+					description: Año calendario de la fecha.
+				column QuarterOfYear
+					caption: Trimestre del año
+					description: Trimestre del año de la fecha.
+				column MonthOfYear
+					caption: Mes del año
+					description: Mes numérico dentro del año.
+				column DayOfMonth
+					caption: Día del mes
+					description: Día numérico dentro del mes.
+

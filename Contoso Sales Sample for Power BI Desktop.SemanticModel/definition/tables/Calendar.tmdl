@@ -1,0 +1,117 @@
+table Calendar
+	lineageTag: d845a13f-f346-474e-a563-b9c565b0f0ca
+
+	column DateKey
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: b7d87544-b317-4f1d-96b5-b759b373c7a6
+		summarizeBy: none
+		sourceColumn: DateKey
+
+		variation Variation
+			isDefault
+			relationship: 0bbf38b3-460f-489d-96cd-9cb0966ac2d3
+			defaultHierarchy: LocalDateTable_21b0cebc-93fb-46b1-9e34-e6bc037b43bb.'Date Hierarchy'
+
+		annotation DataTypeAtRefresh = DateTime#####not a type
+
+		annotation SummarizationSetBy = Automatic
+
+	column DateInt
+		dataType: double
+		isHidden
+		lineageTag: 53e88089-1da5-4694-80ae-98a43bb821b3
+		summarizeBy: sum
+		sourceColumn: DateInt
+
+		annotation DataTypeAtRefresh = Double#####not a type
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MonthName
+		dataType: string
+		lineageTag: 1349f5a7-f174-4e5a-ac62-a7782690e4bc
+		summarizeBy: none
+		sourceColumn: MonthName
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column DayOfWeekName
+		dataType: string
+		lineageTag: 6c58b967-47e3-4b44-b732-b1c278355a7f
+		summarizeBy: none
+		sourceColumn: DayOfWeekName
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 17c91544-871c-43ec-9268-baa3f39fe729
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuarterOfYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 57fcf60b-f08f-4db4-9d19-e8a73943eb7a
+		summarizeBy: sum
+		sourceColumn: QuarterOfYear
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthOfYear
+		dataType: int64
+		formatString: 0
+		lineageTag: adcef942-a375-45e1-88f8-ccdbe18b6c5b
+		summarizeBy: sum
+		sourceColumn: MonthOfYear
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+		annotation SummarizationSetBy = Automatic
+
+	column DayOfMonth
+		dataType: int64
+		formatString: 0
+		lineageTag: 42daf3df-56c5-4cf6-b113-e79c8036481b
+		summarizeBy: sum
+		sourceColumn: DayOfMonth
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calendar-c5851a98-1654-4378-9576-8acf34cce5e3 = m
+		mode: import
+		source =
+				let
+				    Source = Access.Database(File.Contents("C:\Users\owend\Documents\ContosoSalesV31_64bit.accdb")),
+				    _DimDate = Source{[Schema="",Item="DimDate"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(_DimDate,{{"YearKey", Int64.Type}, {"QuarterOfYear", Int64.Type}, {"MonthOfYear", Int64.Type}, {"DayOfMonth", Int64.Type}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"MonthInCalendar", "QuarterInCalendar", "DayInWeek"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Columns",{{"YearKey", "Year"}})
+				in
+				    #"Renamed Columns"
+
+	annotation ColumnsMetadata = {"Columns":[{"Name":"DateKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimDate.{DateKey,0}"},{"Name":"DateInt","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimDate.{DateInt,1}"},{"Name":"Year","Id":"Section1/DimDate/Changed Type.{YearKey,2}"},{"Name":"QuarterOfYear","Id":"Section1/DimDate/Changed Type.{QuarterOfYear,3}"},{"Name":"MonthOfYear","Id":"Section1/DimDate/Changed Type.{MonthOfYear,4}"},{"Name":"DayOfMonth","Id":"Section1/DimDate/Changed Type.{DayOfMonth,5}"},{"Name":"MonthName","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimDate.{MonthName,6}"},{"Name":"DayOfWeekName","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimDate.{DayOfWeekName,9}"}]}
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,155 @@
+table Sales
+	lineageTag: 5f36b6b3-f9db-4d23-b906-232321999082
+
+	column SalesKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9977facc-1493-4761-b130-a518ae949b2c
+		sourceColumn: SalesKey
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column DateKey
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		lineageTag: 44b5adc3-4cad-4f97-b0ce-9d4d663c5f6e
+		sourceColumn: DateKey
+
+		annotation DataTypeAtRefresh = DateTime#####not a type
+
+	column channelKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e814fae8-9728-42d6-9009-b84c153ac415
+		sourceColumn: channelKey
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column StoreKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 818014e2-bdc7-49e1-a018-0c9069090d9d
+		sourceColumn: StoreKey
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f88955a3-1c4d-431d-b862-e77471c81565
+		sourceColumn: ProductKey
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column PromotionKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 29a2b815-a4e6-4353-bd57-578d3569a0c4
+		sourceColumn: PromotionKey
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column UnitCost
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 314b0d52-61be-4935-a662-315e779d5029
+		sourceColumn: UnitCost
+
+		annotation DataTypeAtRefresh = Decimal#####not a type
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column UnitPrice
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 600bb490-933c-4792-94d4-3ac47654416e
+		sourceColumn: UnitPrice
+
+		annotation DataTypeAtRefresh = Decimal#####not a type
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column SalesQuantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 9e433430-7745-429f-9940-b88dee3da5e3
+		sourceColumn: SalesQuantity
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column ReturnQuantity
+		dataType: int64
+		formatString: 0
+		lineageTag: e6c99e95-0c05-44db-9a34-ea789f76b77a
+		sourceColumn: ReturnQuantity
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column ReturnAmount
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 298edad3-55fa-4f6a-b805-f68a3376cf21
+		sourceColumn: ReturnAmount
+
+		annotation DataTypeAtRefresh = Decimal#####not a type
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column DiscountQuantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a540f1d-ce38-47cd-b126-dc5649fa0cf6
+		sourceColumn: DiscountQuantity
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column DiscountAmount
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: d6ba1954-711e-4f73-87f4-e30db4053f9f
+		sourceColumn: DiscountAmount
+
+		annotation DataTypeAtRefresh = Decimal#####not a type
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column TotalCost
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 435e2107-4448-4625-a025-2175b6604536
+		sourceColumn: TotalCost
+
+		annotation DataTypeAtRefresh = Decimal#####not a type
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column SalesAmount
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 365b16a5-5cfc-4908-a664-3b5583eee173
+		sourceColumn: SalesAmount
+
+		annotation DataTypeAtRefresh = Decimal#####not a type
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	partition Sales-d01eb137-1ce7-4ee7-9755-443b893924c4 = m
+		mode: import
+		source =
+				let
+				    Source = Access.Database(File.Contents("C:\Users\owend\Documents\ContosoSalesV31_64bit.accdb")),
+				    _FactSales = Source{[Schema="",Item="FactSales"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(_FactSales,{"CurrencyKey", "ETLLoadID", "LoadDate", "UpdateDate"})
+				in
+				    #"Removed Columns"
+
+	annotation ColumnsMetadata = {"Columns":[{"Name":"SalesKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{SalesKey,0}"},{"Name":"DateKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{DateKey,1}"},{"Name":"channelKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{channelKey,2}"},{"Name":"StoreKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{StoreKey,3}"},{"Name":"ProductKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{ProductKey,4}"},{"Name":"PromotionKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{PromotionKey,5}"},{"Name":"UnitCost","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{UnitCost,7}"},{"Name":"UnitPrice","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{UnitPrice,8}"},{"Name":"SalesQuantity","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{SalesQuantity,9}"},{"Name":"ReturnQuantity","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{ReturnQuantity,10}"},{"Name":"ReturnAmount","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{ReturnAmount,11}"},{"Name":"DiscountQuantity","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{DiscountQuantity,12}"},{"Name":"DiscountAmount","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{DiscountAmount,13}"},{"Name":"TotalCost","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{TotalCost,14}"},{"Name":"SalesAmount","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//FactSales.{SalesAmount,15}"}]}
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,54 @@
+table Geography
+	lineageTag: 939afa56-b6d6-4f91-815c-fa0b6917ffda
+
+	column GeographyKey
+		dataType: double
+		isHidden
+		lineageTag: 84cd7df1-9962-4811-83e2-ec6b1c0a079d
+		sourceColumn: GeographyKey
+
+		annotation DataTypeAtRefresh = Double#####not a type
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column GeographyType
+		dataType: string
+		lineageTag: a5132a5a-5e18-4d7e-8d0a-ebfaef7a9cbd
+		sourceColumn: GeographyType
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column ContinentName
+		dataType: string
+		lineageTag: 32503aa6-2969-4d7e-95d5-deca9ae3bae2
+		sourceColumn: ContinentName
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column RegionCountryName
+		dataType: string
+		lineageTag: eff39c01-1732-49b3-b139-7c55b59c2411
+		sourceColumn: RegionCountryName
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	partition Geography-58d372dd-b829-4a56-ab9b-7254792b8d12 = m
+		mode: import
+		source =
+				let
+				    Source = Access.Database(File.Contents("C:\Users\owend\Documents\ContosoSalesV31_64bit.accdb")),
+				    _DimGeography = Source{[Schema="",Item="DimGeography"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(_DimGeography,{"ETLLoadID", "LoadDate", "UpdateDate"})
+				in
+				    #"Removed Columns"
+
+	annotation ColumnsMetadata = {"Columns":[{"Name":"GeographyKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimGeography.{GeographyKey,0}"},{"Name":"GeographyType","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimGeography.{GeographyType,1}"},{"Name":"ContinentName","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimGeography.{ContinentName,2}"},{"Name":"RegionCountryName","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimGeography.{RegionCountryName,3}"}]}
+
+	annotation PBI_ResultType = Table
+

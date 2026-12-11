@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "name": "sales-from-hell-by-year-category-and-channel",
+      "measure": "Medidas[medida_ventas_sum_sales_amount]",
+      "dimensions": [
+        "'Calendar'[Year]",
+        "'ProductCategory'[ProductCategory]",
+        "'Channel'[Channel]"
+      ],
+      "filters": [
+        "TREATAS({DATE(2011, 1, 1), DATE(2012, 1, 1)}, 'Calendar'[DateKey])",
+        "TREATAS({1, 2}, 'Product'[ProductKey])"
+      ],
+      "baselineExpression": "SUMX(\n    CROSSJOIN(\n        VALUES('Calendar'[DateKey]),\n        VALUES('Product'[ProductKey])\n    ),\n    CALCULATE(\n        SUMX(\n            FILTER(\n                ALL(Sales),\n                Sales[DateKey] =\n                    MAX(Calendar[DateKey])\n                    &&\n                Sales[ProductKey] =\n                    MAX(Product[ProductKey])\n            ),\n            Sales[SalesAmount]\n        )\n    )\n)",
+      "optimizedExpression": "// Suma cada combinacion visible de fecha y producto con filtros directos sobre las claves.\nSUMX(\n    CROSSJOIN(\n        VALUES('Calendar'[DateKey]),\n        VALUES('Product'[ProductKey])\n    ),\n    CALCULATE(\n        VAR _DateKey = MAX('Calendar'[DateKey])\n        VAR _ProductKey = MAX('Product'[ProductKey])\n        RETURN\n            CALCULATE(\n                SUM('Sales'[SalesAmount]),\n                REMOVEFILTERS('Sales'),\n                'Sales'[DateKey] = _DateKey,\n                'Sales'[ProductKey] = _ProductKey\n            )\n    )\n)",
+      "absoluteTolerance": 0.0,
+      "relativeTolerance": 0.0
+    }
+  ]
+}

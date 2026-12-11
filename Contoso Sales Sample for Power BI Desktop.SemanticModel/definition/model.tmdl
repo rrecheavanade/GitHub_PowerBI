@@ -1,0 +1,33 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Channel","Sales","Stores","Promotion","ProductSubcategory","ProductCategory","Product","Geography","Calendar"]
+
+annotation PBI_ProTooling = ["DevMode","TMDL-Extension","MCP-PBIModeling"]
+
+ref table Channel
+ref table Sales
+ref table Stores
+ref table Promotion
+ref table ProductSubcategory
+ref table ProductCategory
+ref table Product
+ref table Geography
+ref table Calendar
+ref table DateTableTemplate_2c0b8957-d866-4c7b-aa1e-9f323a4841d4
+ref table LocalDateTable_e70f5286-d157-4010-9e5d-83871512d279
+ref table LocalDateTable_893a0c04-0196-4a4d-9c1f-8a5e453cac99
+ref table LocalDateTable_21b0cebc-93fb-46b1-9e34-e6bc037b43bb
+ref table Medidas
+
+ref cultureInfo en-US
+ref cultureInfo es-ES
+

@@ -1,0 +1,91 @@
+table Stores
+	lineageTag: 1e319d55-b479-48a4-a461-3d2a29c938aa
+
+	column StoreKey
+		dataType: double
+		isHidden
+		lineageTag: 463a47cf-294f-4156-b690-c30f58b9a436
+		sourceColumn: StoreKey
+
+		annotation DataTypeAtRefresh = Double#####not a type
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column GeographyKey
+		dataType: double
+		isHidden
+		lineageTag: 10b53dcc-f216-41e1-9d07-0f0c4765d742
+		sourceColumn: GeographyKey
+
+		annotation DataTypeAtRefresh = Double#####not a type
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column StoreType
+		dataType: string
+		lineageTag: 4b12472c-623a-404e-881b-0b6be5db8fb5
+		sourceColumn: StoreType
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column StoreName
+		dataType: string
+		lineageTag: d7dfd727-c6ec-42e1-9cf7-806b0457b52f
+		sourceColumn: StoreName
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column Status
+		dataType: string
+		lineageTag: 5bae085d-3233-4477-8f43-4994e6153690
+		sourceColumn: Status
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column CloseReason
+		dataType: string
+		lineageTag: beea7107-5bce-485f-879e-0188a11c0e3e
+		sourceColumn: CloseReason
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column EmployeeCount
+		dataType: double
+		lineageTag: 588f2170-f0b3-47c8-90d9-de75396a9f54
+		sourceColumn: EmployeeCount
+
+		annotation DataTypeAtRefresh = Double#####not a type
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SellingAreaSize
+		dataType: double
+		lineageTag: 0064fe51-1903-4022-9fcb-29a2bf1cab1c
+		sourceColumn: SellingAreaSize
+
+		annotation DataTypeAtRefresh = Double#####not a type
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Stores-9adb2fe5-82cc-4247-9cbf-199daa1f6820 = m
+		mode: import
+		source =
+				let
+				    Source = Access.Database(File.Contents("C:\Users\owend\Documents\ContosoSalesV31_64bit.accdb")),
+				    _DimStores = Source{[Schema="",Item="DimStores"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(_DimStores,{"StoreManager", "CloseDate", "OpenDate", "ZipCode", "ZipCodeExtension", "StorePhone", "StoreFax", "AddressLine1", "AddressLine2", "LastRemodelDate", "GeoLocation", "Geometry", "ETLLoadID", "LoadDate", "UpdateDate", "EntityKey", "StoreDescription"})
+				in
+				    #"Removed Columns"
+
+	annotation ColumnsMetadata = {"Columns":[{"Name":"StoreKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimStores.{StoreKey,0}"},{"Name":"GeographyKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimStores.{GeographyKey,1}"},{"Name":"StoreType","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimStores.{StoreType,3}"},{"Name":"StoreName","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimStores.{StoreName,4}"},{"Name":"Status","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimStores.{Status,6}"},{"Name":"CloseReason","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimStores.{CloseReason,16}"},{"Name":"EmployeeCount","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimStores.{EmployeeCount,17}"},{"Name":"SellingAreaSize","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimStores.{SellingAreaSize,18}"}]}
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,45 @@
+table ProductSubcategory
+	lineageTag: 576ab5a6-e2cc-4034-8a8e-a9e80802654f
+
+	column ProductSubcategoryKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 806424de-4001-466b-9b99-e1fc45a46fd2
+		sourceColumn: ProductSubcategoryKey
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column ProductSubcategory
+		dataType: string
+		lineageTag: 85f38fb2-4c2e-4f3d-a422-f7444c14161a
+		sourceColumn: ProductSubcategory
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	column ProductCategoryKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e79ce776-737f-416b-a1b7-90358948171d
+		sourceColumn: ProductCategoryKey
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	partition ProductSubcategory-aa5c8a99-d0a5-480c-bacf-c3b1c9950bbc = m
+		mode: import
+		source =
+				let
+				    Source = Access.Database(File.Contents("C:\Users\owend\Documents\ContosoSalesV31_64bit.accdb")),
+				    _DimProductSubcategory = Source{[Schema="",Item="DimProductSubcategory"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(_DimProductSubcategory,{"ProductSubcategoryLabel", "ProductSubcategoryDescription", "ETLLoadID", "LoadDate", "UpdateDate"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Columns",{{"ProductSubcategoryName", "ProductSubcategory"}})
+				in
+				    #"Renamed Columns"
+
+	annotation ColumnsMetadata = {"Columns":[{"Name":"ProductSubcategoryKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimProductSubcategory.{ProductSubcategoryKey,0}"},{"Name":"ProductSubcategory","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimProductSubcategory.{ProductSubcategoryName,2}"},{"Name":"ProductCategoryKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimProductSubcategory.{ProductCategoryKey,4}"}]}
+
+	annotation PBI_ResultType = Table
+

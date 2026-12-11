@@ -1,0 +1,762 @@
+{
+  "workflow": "companion",
+  "specName": "Traduccion integral del modelo al español",
+  "branch": "main",
+  "currentStep": "implement",
+  "status": "implementing",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-01T09:33:56.495Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-01T09:36:52.770Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-01T09:33:56.495Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-01T09:41:08.729Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-01T09:42:33.380Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-01T09:43:25.194Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-01T09:44:51.367Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:54.832Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:54.834Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:54.846Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:54.848Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T006",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:54.850Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T007",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:54.852Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T008",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:54.856Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T009",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:54.858Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T010",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:54.859Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T011",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.101Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T012",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.102Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T013",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.104Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T014",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.106Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T015",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.108Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T016",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.111Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T017",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.113Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T018",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.115Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T019",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.116Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T020",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.118Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T021",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.120Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T022",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.122Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T023",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.123Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T024",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.127Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T026",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.129Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T027",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.130Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T028",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.132Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T029",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.134Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T030",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.136Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T031",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.137Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T032",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.139Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T033",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.142Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T034",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.144Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T035",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.146Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T037",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.148Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T039",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.150Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T040",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.151Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T041",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.153Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T042",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-01T09:49:57.154Z"
+    }
+  ],
+  "telemetryInstanceId": "825d7fe9-4c0b-4aaf-976b-447a69b5600d",
+  "request": "Quiero traducir todo el modelo al espaÃ±ol: tablas, columnas, medidas, descripciones. Todo.",
+  "expectations": [
+    "No stored-data translation",
+    "No logic, security or cardinality changes",
+    "No Fabric publication"
+  ],
+  "context": [
+    "area: Contoso Sales Sample for Power BI Desktop.SemanticModel",
+    "area: Contoso Sales Sample for Power BI Desktop.Report",
+    "constraint: Preserve PBIP relationships, lineage tags and source partitions"
+  ],
+  "coverage": {
+    "FR-001": {
+      "title": "Todas las tablas visibles presentan nombres en espaÃ±ol."
+    },
+    "FR-002": {
+      "title": "Todas las columnas visibles presentan nombres en espaÃ±ol."
+    },
+    "FR-003": {
+      "title": "Todas las medidas presentan nombres y descripciones en espaÃ±ol."
+    },
+    "FR-004": {
+      "title": "Cada elemento con significado empresarial tiene descripciÃ³n en espaÃ±ol."
+    },
+    "FR-005": {
+      "title": "Los orÃ­genes tÃ©cnicos y las particiones permanecen alineados."
+    },
+    "FR-006": {
+      "title": "Las relaciones conservan sus claves y sentido de filtrado."
+    },
+    "FR-007": {
+      "title": "Las expresiones DAX mantienen equivalencia funcional."
+    },
+    "FR-008": {
+      "title": "El informe conserva su vÃ­nculo al modelo hermano."
+    },
+    "FR-009": {
+      "title": "El modelo usa una cultura regional en espaÃ±ol."
+    },
+    "FR-010": {
+      "title": "Las carpetas y grupos mantienen su organizaciÃ³n funcional."
+    },
+    "FR-011": {
+      "title": "Las claves tÃ©cnicas ocultas siguen ocultas."
+    }
+  },
+  "classification": {
+    "scopeSignal": "larger",
+    "verdict": "normal",
+    "projectedTasks": 24,
+    "projectedFiles": 16
+  },
+  "intent": "Traducir integralmente la experiencia visible del modelo Contoso al espaÃ±ol sin cambiar datos ni lÃ³gica empresarial",
+  "size": "normal",
+  "currentTask": "T005",
+  "task_summaries": {
+    "T001": {
+      "status": "DONE",
+      "did": "Capturados inventarios base y creada la cobertura de nombres españoles preservando identificadores técnicos.",
+      "files": [
+        "specs/001-traducir-modelo-espanol/data-model.md",
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/"
+      ],
+      "wave": "T001-T010"
+    },
+    "T002": {
+      "status": "DONE",
+      "did": "Capturados inventarios base y creada la cobertura de nombres españoles preservando identificadores técnicos.",
+      "files": [
+        "specs/001-traducir-modelo-espanol/data-model.md",
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/"
+      ],
+      "wave": "T001-T010"
+    },
+    "T003": {
+      "status": "DONE",
+      "did": "Capturados inventarios base y creada la cobertura de nombres españoles preservando identificadores técnicos.",
+      "files": [
+        "specs/001-traducir-modelo-espanol/data-model.md",
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/"
+      ],
+      "wave": "T001-T010"
+    },
+    "T004": {
+      "status": "DONE",
+      "did": "Capturados inventarios base y creada la cobertura de nombres españoles preservando identificadores técnicos.",
+      "files": [
+        "specs/001-traducir-modelo-espanol/data-model.md",
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/"
+      ],
+      "wave": "T001-T010"
+    },
+    "T006": {
+      "status": "DONE",
+      "did": "Capturados inventarios base y creada la cobertura de nombres españoles preservando identificadores técnicos.",
+      "files": [
+        "specs/001-traducir-modelo-espanol/data-model.md",
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/"
+      ],
+      "wave": "T001-T010"
+    },
+    "T007": {
+      "status": "DONE",
+      "did": "Capturados inventarios base y creada la cobertura de nombres españoles preservando identificadores técnicos.",
+      "files": [
+        "specs/001-traducir-modelo-espanol/data-model.md",
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/"
+      ],
+      "wave": "T001-T010"
+    },
+    "T008": {
+      "status": "DONE",
+      "did": "Capturados inventarios base y creada la cobertura de nombres españoles preservando identificadores técnicos.",
+      "files": [
+        "specs/001-traducir-modelo-espanol/data-model.md",
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/"
+      ],
+      "wave": "T001-T010"
+    },
+    "T009": {
+      "status": "DONE",
+      "did": "Capturados inventarios base y creada la cobertura de nombres españoles preservando identificadores técnicos.",
+      "files": [
+        "specs/001-traducir-modelo-espanol/data-model.md",
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/"
+      ],
+      "wave": "T001-T010"
+    },
+    "T010": {
+      "status": "DONE",
+      "did": "Capturados inventarios base y creada la cobertura de nombres españoles preservando identificadores técnicos.",
+      "files": [
+        "specs/001-traducir-modelo-espanol/data-model.md",
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/"
+      ],
+      "wave": "T001-T010"
+    },
+    "T011": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T012": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T013": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T014": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T015": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T016": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T017": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T018": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T019": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T020": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T021": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T022": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T023": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T024": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T026": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T027": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T028": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T029": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T030": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T031": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T032": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T033": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T034": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T035": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T037": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T039": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T040": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T041": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    },
+    "T042": {
+      "status": "DONE",
+      "did": "Añadidas traducciones de tablas, columnas y medidas y exportado el modelo TMDL con cultura es-ES.",
+      "files": [
+        "Contoso Sales Sample for Power BI Desktop.SemanticModel/definition/",
+        "specs/001-traducir-modelo-espanol/quickstart.md"
+      ],
+      "wave": "T011-T042"
+    }
+  }
+}

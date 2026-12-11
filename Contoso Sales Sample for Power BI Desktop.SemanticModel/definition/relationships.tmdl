@@ -1,0 +1,54 @@
+relationship 4f81913b-9717-434b-944d-0fe871897062
+	crossFilteringBehavior: bothDirections
+	fromColumn: Sales.PromotionKey
+	toColumn: Promotion.PromotionKey
+
+relationship d219834a-6b75-4cb0-9090-71ed9a06b8f1
+	crossFilteringBehavior: bothDirections
+	fromColumn: Stores.GeographyKey
+	toColumn: Geography.GeographyKey
+
+relationship 7b03cb88-7ab8-46af-814c-22aa8eceecf5
+	crossFilteringBehavior: bothDirections
+	fromColumn: ProductSubcategory.ProductCategoryKey
+	toColumn: ProductCategory.ProductCategoryKey
+
+relationship bd936648-662f-4438-8a8c-e746b530d8ea
+	crossFilteringBehavior: bothDirections
+	fromColumn: Sales.channelKey
+	toColumn: Channel.Channel
+
+relationship 51df2141-24dd-4ef8-8dd1-bf65764161e7
+	crossFilteringBehavior: bothDirections
+	fromColumn: Sales.ProductKey
+	toColumn: Product.ProductKey
+
+relationship 7656b2ab-bac3-4fef-9ded-3aaf77d08a40
+	crossFilteringBehavior: bothDirections
+	fromColumn: Product.ProductSubcategoryKey
+	toColumn: ProductSubcategory.ProductSubcategoryKey
+
+relationship bd4c3275-3b43-4e3e-a58c-45aff42a0511
+	crossFilteringBehavior: bothDirections
+	fromColumn: Sales.StoreKey
+	toColumn: Stores.StoreKey
+
+relationship 15c0abd7-713b-4e84-a222-926926de07e4
+	fromColumn: Sales.DateKey
+	toColumn: Calendar.DateKey
+
+relationship 9f307daa-be61-4a9c-86d4-a4bbae192a6c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Promotion.StartDate
+	toColumn: LocalDateTable_e70f5286-d157-4010-9e5d-83871512d279.Date
+
+relationship 49b021cf-011c-4e7e-be4a-b9a908856022
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Promotion.EndDate
+	toColumn: LocalDateTable_893a0c04-0196-4a4d-9c1f-8a5e453cac99.Date
+
+relationship 0bbf38b3-460f-489d-96cd-9cb0966ac2d3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Calendar.DateKey
+	toColumn: LocalDateTable_21b0cebc-93fb-46b1-9e34-e6bc037b43bb.Date
+

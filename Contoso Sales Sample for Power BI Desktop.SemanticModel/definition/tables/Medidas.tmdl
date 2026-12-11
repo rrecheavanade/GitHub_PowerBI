@@ -1,0 +1,47 @@
+table Medidas
+	lineageTag: 310e6c0d-c451-4b92-8f3e-160855f90610
+
+	measure sum_medida_sales_amount =
+			// Suma el importe de ventas respetando el contexto de filtros actual.
+			SUM(Sales[SalesAmount])
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: Medida
+		lineageTag: 46fa7782-98e1-4c0d-82b6-0137b896fccd
+
+	measure medida_ventas_sum_sales_amount =
+			// Suma cada combinacion visible de fecha y producto con filtros directos sobre las claves.
+			SUMX(
+			    CROSSJOIN(
+			        VALUES('Calendar'[DateKey]),
+			        VALUES('Product'[ProductKey])
+			    ),
+			    CALCULATE(
+			        VAR _DateKey = MAX('Calendar'[DateKey])
+			        VAR _ProductKey = MAX('Product'[ProductKey])
+			        RETURN
+			            CALCULATE(
+			                SUM('Sales'[SalesAmount]),
+			                REMOVEFILTERS('Sales'),
+			                'Sales'[DateKey] = _DateKey,
+			                'Sales'[ProductKey] = _ProductKey
+			            )
+			    )
+			)
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: Medida\Ventas
+		lineageTag: 0e0f6eb2-1170-4bb3-b3b2-fb543567c4a6
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column Placeholder
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c8615ec4-3dc0-45f7-8ca8-9900e0899645
+		summarizeBy: none
+		sourceColumn: [Placeholder]
+
+	partition Medidas = calculated
+		mode: import
+		source = ROW("Placeholder", 0)
+

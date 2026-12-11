@@ -1,0 +1,36 @@
+table ProductCategory
+	lineageTag: dfa60831-194c-4619-ad2e-f05320d6f138
+
+	column ProductCategoryKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: daa0df2b-4c1b-4ad3-82d1-1018fb39be41
+		sourceColumn: ProductCategoryKey
+
+		annotation DataTypeAtRefresh = Int64#####not a type
+
+	column ProductCategory
+		dataType: string
+		lineageTag: b4661588-6185-42d9-92cb-2d3d32ffb537
+		sourceColumn: ProductCategory
+
+		annotation DataTypeAtRefresh = String#####not a type
+
+		annotation PBI_FormatHint = {"isText":true}
+
+	partition ProductCategory-b82a23c6-fdce-4a34-a948-36a3255c445c = m
+		mode: import
+		source =
+				let
+				    Source = Access.Database(File.Contents("C:\Users\owend\Documents\ContosoSalesV31_64bit.accdb")),
+				    _DimProductCategory = Source{[Schema="",Item="DimProductCategory"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(_DimProductCategory,{"ProductCategoryLabel", "ETLLoadID", "LoadDate", "UpdateDate", "ProductCategoryDescription"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Columns",{{"ProductCategoryName", "ProductCategory"}})
+				in
+				    #"Renamed Columns"
+
+	annotation ColumnsMetadata = {"Columns":[{"Name":"ProductCategoryKey","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimProductCategory.{ProductCategoryKey,0}"},{"Name":"ProductCategory","Id":"Server.Database\\/1/File/c:\\\\users\\\\owend\\\\documents\\\\contososalesv31_64bit.accdb//DimProductCategory.{ProductCategoryName,2}"}]}
+
+	annotation PBI_ResultType = Table
+
